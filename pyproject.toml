@@ -1,0 +1,22 @@
+[tool.poetry]
+name = "readme-gen"
+version = "0.1.0"
+description = "Automated README generator using LangChain and Gemini"
+authors = ["Antigravity <antigravity@example.com>"]
+packages = [{include = "readme_gen", from = "src"}]
+
+[tool.poetry.dependencies]
+python = "^3.9"
+click = "^8.1.7"
+pathspec = "^0.12.1"
+langchain = "^0.2.0"
+langchain-core = "^0.2.0"
+langchain-google-genai = "^1.0.0"
+rich = "^13.7.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry.scripts]
+readme-gen = "readme_gen.main:cli"
