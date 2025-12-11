@@ -2,7 +2,7 @@
 name = "readme-gen"
 version = "0.1.0"
 description = "Automated README generator using LangChain and Gemini"
-authors = ["Antigravity <antigravity@example.com>"]
+authors = ["crrankyy"]
 packages = [{include = "readme_gen", from = "src"}]
 
 [tool.poetry.dependencies]
