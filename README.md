@@ -27,7 +27,7 @@ To get `readme-gen` up and running, follow these steps:
 
 1.  **Clone the Repository**:
     ```bash
-    git clone https://github.com/your-username/readme-gen.git # Replace with actual repo URL
+    git clone https://github.com/crrankyy/readme-gen.git
     cd readme-gen
     ```
 
